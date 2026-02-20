@@ -1,3 +1,5 @@
+# This is a simple password generator ans strength checker
+
 import string
 import random
 
